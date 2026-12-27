@@ -1,0 +1,7 @@
+state/
+research/cache/
+out/
+.env
+*.log
+*.tar.gz
+*agent.json
